@@ -1,0 +1,11 @@
+@"
+broker
+sensor_node
+telemetry_client
+hello
+hello.c
+traces/
+traces2/
+*.kev
+__pycache__/
+"@ | Out-File -Encoding ascii .gitignore
